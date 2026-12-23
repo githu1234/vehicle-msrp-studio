@@ -26,7 +26,7 @@ The app reads `car_MSRP.csv`, `msrp_ann.keras`, and `preprocessor.joblib` beside
 
 1. Push this repository to GitHub.
 2. In Streamlit Community Cloud, create an app from the repository.
-3. Select branch `main` and entrypoint `streamlit_app/app.py`.
+3. Select branch `main` and entrypoint `app.py`.
 4. Select Python 3.11 in Advanced settings and deploy.
 
 `requirements.txt` is alongside the app entrypoint. The repo includes only the app, its model artifacts, and the supplied vehicle dataset; the class roster workbook and assignment document are not included.
